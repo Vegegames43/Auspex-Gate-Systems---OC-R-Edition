@@ -6,8 +6,8 @@
 
 local shell = require("shell")
 
-local url = "https://raw.githubusercontent.com/Vegegames43/Auspex-Gate-Systems---OC-R-Edition/main/installer.lua"
-local path = "/tmp/ags_installer.lua"
+local url = "https://raw.githubusercontent.com/Vegegames43/Auspex-Gate-Systems---OC-R-Edition/main/Installer.lua"
+local path = "/tmp/ags_Installer.lua"
 
 print("========================================")
 print("       AUSPEX GATE SYSTEMS")
