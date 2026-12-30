@@ -46,7 +46,7 @@ Features and compatibility are subject to change as development progresses.
 
 ## Project Status
 
-**Status: Work in Progress / Experimental**
+  Status: Work in Progress
 
 This is an unofficial community modification and port of the original project.
 
